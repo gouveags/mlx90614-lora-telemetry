@@ -1,0 +1,3 @@
+LoRa
+Adafruit MLX90614 Library
+Adafruit BusIO
